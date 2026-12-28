@@ -1,2 +1,3 @@
-# python_case_study_01
-Case study number one on Python, for ICTAK AI-ML IIT PKD(B2) course
+# Case study on Python - Student Record Management System
+- ICTAK AI-ML IIT PKD(B2) course
+- Aravind A
